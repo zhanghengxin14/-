@@ -25,6 +25,7 @@
 ```powershell
 pip install pyside6
 ```
+<img width="662" height="543" alt="image" src="https://github.com/user-attachments/assets/6ced008b-28f4-4c91-9b09-7b490c9af5d0" />
 
 ### 运行
 ```powershell
